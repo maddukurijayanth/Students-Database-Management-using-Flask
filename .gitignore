@@ -1,0 +1,6 @@
+.venv/ 
+student_detials.db 
+__pycache__/ 
+*.pyc 
+.env 
+.vscode/ 
